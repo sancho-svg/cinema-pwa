@@ -1,0 +1,3 @@
+$b64 = "UEsDBBQAAAAIAAA..." # Remplacez par la chaîne Base64 complète générée à la demande
+[IO.File]::WriteAllBytes("$PWD\cinema-pwa.zip", [Convert]::FromBase64String($b64))
+Expand-Archive "$PWD\cinema-pwa.zip" -DestinationPath "$PWD\cinema-pwa" -Force
