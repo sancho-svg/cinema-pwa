@@ -1,0 +1,37 @@
+<!DOCTYPE html>
+<html lang="fr" dir="ltr">
+<head>
+<meta charset="utf-8">
+<title>Ciné — films, séries, documentaires et sport gratuits en français</title>
+<meta name="viewport" content="width=device-width, initial-scale=1, viewport-fit=cover">
+<meta name="description" content="Documentaires, films entiers, séries et sport gratuits, en français ou sous-titrés en français, trouvés sur tout le web.">
+<meta name="application-name" content="Ciné"><meta name="apple-mobile-web-app-title" content="Ciné"><meta name="apple-mobile-web-app-capable" content="yes">
+<meta name="theme-color" content="#f3eee6">
+<link rel="manifest" href="./manifest.webmanifest">
+<link rel="icon" href="./icon.svg" type="image/svg+xml">
+<link rel="apple-touch-icon" href="./icon-180.png">
+<link rel="stylesheet" href="./styles.css">
+</head>
+<body>
+<div class="wrap">
+<header><h1><img src="./icon.svg" width="34" height="34" alt="">Ciné</h1>
+<div class="tools"><button id="fsm" aria-label="Réduire le texte">A−</button><button id="fsp" aria-label="Agrandir le texte">A+</button><button id="th" aria-label="Changer de thème">◐</button><button id="fv" aria-label="Favoris">♥</button><button id="cfg" aria-label="Réglages">⚙</button></div></header>
+<p class="sub">Documentaires, films entiers, séries et sport gratuits, en français ou sous-titrés en français. <span class="badge">Tout le web</span></p>
+<div class="tabs" role="tablist" id="tabs"></div>
+<h2 class="banner" id="banner"></h2>
+<div class="bar"><input id="q" type="search" autocomplete="off" aria-label="Recherche"><button id="x" aria-label="Effacer">✕</button><button id="go" class="pri">Rechercher</button></div>
+<div class="row"><label for="dur">Durée</label><select id="dur"><option value="">Toutes</option><option value="s">&lt; 1 h</option><option value="m">1 h – 1 h 30</option><option value="l">&gt; 1 h 30</option></select>
+<label for="lang" id="ll">Version</label><select id="lang"><option value="">VF ou VOSTFR</option><option value="vf">VF</option><option value="vostfr">VOSTFR</option></select>
+<label for="tri">Tri</label><select id="tri"><option value="">Pertinence</option><option value="d">Durée</option></select></div>
+<p id="st" class="sub" aria-live="polite"></p>
+<div id="grid" class="grid"></div>
+<div style="text-align:center"><button id="more" class="pri" hidden>Voir plus</button></div>
+<section class="box"><h2>Chercher aussi sur le web</h2><div class="links" id="links"></div></section>
+<footer>Ciné n’héberge rien. La recherche parcourt le web. Elle ne garde que le français ou le sous-titré français (sauf pour le sport). Elle ne mélange pas films, séries, documentaires et sport.</footer>
+</div>
+<dialog id="dlg"></dialog>
+<dialog id="set"><h2>Réglages</h2><p class="sub">Clés facultatives, gardées sur cet appareil uniquement. Elles ouvrent le web entier (Google) et YouTube.</p>
+<label>Clé Google (Programmable Search)<input id="kg" autocomplete="off"></label><label>Identifiant du moteur (cx)<input id="kx" autocomplete="off"></label><label>Clé YouTube Data API<input id="ky" autocomplete="off"></label>
+<div class="row"><button id="ks" class="pri">Enregistrer</button><button id="kc">Fermer</button></div></dialog>
+<script src="./app.js"></script>
+</body></html>
